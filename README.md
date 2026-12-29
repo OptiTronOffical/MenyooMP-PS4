@@ -44,7 +44,7 @@ Without an active session, the menu shows `No active session`.
 
 ## Installation (FTP)
 
-1. Download **`menyoomp_ps4.prx`** from the MenyooMP Releases page. If you do not already have Menyoo's asset folder, download **`menyooStuff.zip`** from the [original port's releases](https://github.com/adri22235/MenyooSP-PS4/releases).
+1. Download **`menyoomp 1.0 Release`** from the MenyooMP Releases page.
 2. Copy `menyoomp_ps4.prx` to your PS4 at:
    ```text
    /data/GoldHEN/plugins/menyoomp_ps4.prx
