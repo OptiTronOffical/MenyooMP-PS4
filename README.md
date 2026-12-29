@@ -1,5 +1,8 @@
 # MenyooMP for PS4 (GTA V `CUSA00411` v1.57, GoldHEN PRX)
 
+
+Forked from : https://github.com/adri22235/MenyooSP-PS4 - Credits given below
+
 **Improvements and PRs welcomed, especially self protections, and player trolling, ect, claude wouldnt do that **
 ----------------------------
 
