@@ -1,5 +1,9 @@
 # MenyooMP for PS4 (GTA V `CUSA00411` v1.57, GoldHEN PRX)
 
+**Improvements and PRs welcomed, especially self protections, and player trolling, ect, claude wouldnt do that **
+----------------------------
+
+
 MenyooMP is a modified version of the PS4 port of [MAFINS/MenyooSP](https://github.com/MAFINS/MenyooSP) that adds a **Network** menu, adapted from [OptiMenu](https://github.com/OptiTronOffical/OptiMenu).
 
 > **Status:** The Network menu compiles but has **not been tested in a live session**.
